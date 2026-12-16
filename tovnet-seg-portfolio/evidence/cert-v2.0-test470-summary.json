@@ -1,0 +1,39 @@
+{
+ "source": "tovnet-seg V2.0 x sealed test set (470 frames), self-measured 3 runs on 2026-11-05 under the same conditions as the KGcT test (certificate 26-10169, 2026-11-20)",
+ "model": "tovnet-seg V2.0 (OneFormer Swin-Large, 2-class fine-tune)",
+ "model_md5": "84517a2e5623595a1f3075f46bffa5e0",
+ "input": "1920x1080+8px pad, bf16, argmax",
+ "gpu": "NVIDIA RTX A5000",
+ "testset": {
+  "frames": 470,
+  "manual_labelled": 376,
+  "early_data": 94,
+  "manual_groups": 7,
+  "frames_with_floating_matter": 437,
+  "alarm_positive": 70,
+  "alarm_threshold_pct": 25,
+  "labels_md5": "783341831c77c250076596dbad9c4574"
+ },
+ "metrics": {
+  "A_miou_2cls": 0.904121,
+  "A_iou_sludge_pixel": 0.834728,
+  "A_iou_bg_pixel": 0.973515,
+  "A_iou_sludge_mean": 0.743546,
+  "A_pixel_acc": 0.97664,
+  "A_fp_pct": 1.095524,
+  "B_alarm_acc": 0.976596,
+  "B_alarm_precision": 0.940299,
+  "B_alarm_recall": 0.9
+ },
+ "alarm_counts": {
+  "false_alarm": 4,
+  "missed_alarm": 7
+ },
+ "infer_sec_mean": 0.6214,
+ "three_runs_identical": true,
+ "certified": {
+  "miou_pct": 90.41,
+  "alarm_accuracy_pct": 97.66,
+  "alarm_matched": "459/470"
+ }
+}
