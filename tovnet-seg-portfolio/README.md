@@ -41,7 +41,7 @@ flowchart LR
 | 라벨 데이터 | — | 1,238장 → 5,187장 |
 | 운영 모델 | — | v1.3 → v1.6 → V2.0 |
 
-[3단계 상세](03-final.md) · [공인시험](CERTIFICATION.md) · [최종보고서 요약](FINAL_REPORT.md) · [전체 타임라인](TIMELINE.md) · [시험 집계 JSON](evidence/cert-v2.0-test470-summary.json)
+[**구현 상세**](IMPLEMENTATION.md) · [3단계 상세](03-final.md) · [공인시험](CERTIFICATION.md) · [최종보고서 요약](FINAL_REPORT.md) · [전체 타임라인](TIMELINE.md) · [시험 집계 JSON](evidence/cert-v2.0-test470-summary.json)
 
 아래 '현재까지 확인한 내용'과 '결과를 어떻게 읽는가'는 2026-09-29 기준 기록입니다. v3 후보 평가는 이후 v1.3으로 운영에 적용됐고, 최종 운영 모델은 V2.0입니다.
 
@@ -64,6 +64,7 @@ v3 후보의 부유물 IoU는 세 평가셋에서 상승했지만, 수작업 검
 - [1단계: 중간발표까지](01-before-interim.md)
 - [2단계: 중간발표 이후](02-after-interim.md)
 - [3단계: 최종 — 공인시험과 과제 마무리](03-final.md)
+- [**구현 상세: 문제가 생긴 지점과 고친 방법**](IMPLEMENTATION.md)
 - [공인시험 상세](CERTIFICATION.md) · [최종보고서 요약](FINAL_REPORT.md) · [타임라인](TIMELINE.md)
 - [두 단계로 설명하는 발표 스크립트](PRESENTATION_SCRIPT.md)
 - [기존 발표 PDF](TOVNET-SEG_기술인수_발표포트폴리오_양호용.pdf) / [PPTX](TOVNET-SEG_기술인수_발표포트폴리오_양호용.pptx)
